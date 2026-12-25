@@ -10,7 +10,7 @@ Open to full-time roles and freelance projects, remote or in Ukraine.
 
 ## Selected work
 
-### [Lentra](https://github.com/frontwebil/lentra): CRM for website leads
+### [Lentra](https://github.com/ilyhaha/lentra): CRM for website leads
 [Live site](https://lentra-teal.vercel.app)
 
 A business connects its website, and every form submission lands in one dashboard.
@@ -22,7 +22,7 @@ A business connects its website, and every form submission lands in one dashboar
 
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `NextAuth` `Redux Toolkit` `Telegram Bot API`
 
-### [Clave](https://github.com/frontwebil/bolts-nuts): online hardware store in Canada
+### [Clave](https://github.com/ilyhaha/bolts-nuts): online hardware store in Canada
 [Live site](https://www.clavestore.ca)
 
 - Stripe Checkout, with orders confirmed through signature-verified webhooks
@@ -32,7 +32,7 @@ A business connects its website, and every form submission lands in one dashboar
 
 `Next.js` `TypeScript` `MongoDB` `Prisma` `Stripe` `NextAuth` `Cloudinary`
 
-### [SOFTH](https://github.com/frontwebil/softh): dental clinic website
+### [SOFTH](https://github.com/ilyhaha/softh): dental clinic website
 [Live site](https://www.softh-cto.com)
 
 - Services and testimonials that the clinic edits in its own admin panel
@@ -41,7 +41,7 @@ A business connects its website, and every form submission lands in one dashboar
 
 `Next.js` `TypeScript` `PostgreSQL` `Neon` `Prisma` `NextAuth`
 
-### [Vektra](https://github.com/frontwebil/vektra-new): digital agency website
+### [Vektra](https://github.com/ilyhaha/vektra-new): digital agency website
 [Live site](https://vektra-ruby.vercel.app)
 
 - WebGL particle illustrations and scroll animations
@@ -50,7 +50,7 @@ A business connects its website, and every form submission lands in one dashboar
 
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `GSAP` `Lenis` `WebGL`
 
-### [PumpLabUA](https://github.com/frontwebil/pumplabua): sports nutrition store
+### [PumpLabUA](https://github.com/ilyhaha/pumplabua): sports nutrition store
 
 - WayForPay payments with webhook signature checks
 - Nova Poshta city and branch lookup at checkout
