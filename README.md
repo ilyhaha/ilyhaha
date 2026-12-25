@@ -51,6 +51,7 @@ A business connects its website, and every form submission lands in one dashboar
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `GSAP` `Lenis` `WebGL`
 
 ### [PumpLabUA](https://github.com/ilyhaha/pumplabua): sports nutrition store
+[Live site](https://www.pumplabua.shop)
 
 - WayForPay payments with webhook signature checks
 - Nova Poshta city and branch lookup at checkout
@@ -62,10 +63,10 @@ A business connects its website, and every form submission lands in one dashboar
 
 | Area | Tools |
 |---|---|
-| Frontend | React, Next.js (App Router), TypeScript, Tailwind CSS, Redux Toolkit, Zustand, React Query , tRPC |
+| Frontend | React, Next.js (App Router), TypeScript, Tailwind CSS, Redux Toolkit, Zustand, React Query |
 | Animation | GSAP, Framer Motion, WebGL |
-| Backend | Node.js, Express, Next.js API routes, Prisma, NextAuth, Sessions |
-| Databases | PostgreSQL, MongoDB, NeonDB |
-| Payments and delivery | Stripe, WayForPay, Nova Poshta, Easyship, MonoAPI |
+| Backend | Node.js, Express, Next.js API routes, Prisma, NextAuth |
+| Databases | PostgreSQL, MongoDB |
+| Payments and delivery | Stripe, WayForPay, Nova Poshta, Easyship |
 | Other services | Telegram Bot API, Cloudinary, Resend |
 | Deployment | Vercel, Neon |
