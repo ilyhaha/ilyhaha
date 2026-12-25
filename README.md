@@ -63,10 +63,10 @@ A business connects its website, and every form submission lands in one dashboar
 
 | Area | Tools |
 |---|---|
-| Frontend | React, Next.js (App Router), TypeScript, Tailwind CSS, Redux Toolkit, Zustand, React Query |
+| Frontend | React, Next.js (App Router), TypeScript, Tailwind CSS, Redux Toolkit, Zustand, React Query , tRPC |
 | Animation | GSAP, Framer Motion, WebGL |
-| Backend | Node.js, Express, Next.js API routes, Prisma, NextAuth |
-| Databases | PostgreSQL, MongoDB |
-| Payments and delivery | Stripe, WayForPay, Nova Poshta, Easyship |
+| Backend | Node.js, Express, Next.js API routes, Prisma, NextAuth, Sessions |
+| Databases | PostgreSQL, MongoDB, NeonDB |
+| Payments and delivery | Stripe, WayForPay, Nova Poshta, Easyship, MonoAPI |
 | Other services | Telegram Bot API, Cloudinary, Resend |
 | Deployment | Vercel, Neon, VPS |
