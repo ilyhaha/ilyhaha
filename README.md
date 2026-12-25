@@ -69,4 +69,4 @@ A business connects its website, and every form submission lands in one dashboar
 | Databases | PostgreSQL, MongoDB |
 | Payments and delivery | Stripe, WayForPay, Nova Poshta, Easyship |
 | Other services | Telegram Bot API, Cloudinary, Resend |
-| Deployment | Vercel, Neon |
+| Deployment | Vercel, Neon, VPS |
